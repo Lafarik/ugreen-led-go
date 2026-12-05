@@ -59,6 +59,12 @@ Prototype (started February 2026). DXP480T Plus support added October 2026. Use 
 
 The `0x3a` LED protocol is based on the work in [miskcoo/ugreen_leds_controller](https://github.com/miskcoo/ugreen_leds_controller) (MIT License). The DXP480T Plus sequence comes from the users in issue #6 there and from [nuvolacat](https://github.com/nuvolacat/UGREEN-DXP480T-PLUS_Arc-Xpenology-LedFIX) (MIT). This repository is an independent Go implementation.
 
+## Background / Hintergrund
+
+My second Proxmox host is a UGREEN DXP480T Plus; how it fits into my homelab is described (in German) at https://serverimkeller.de/mini-pc-heimserver.
+
+*Mein zweiter Proxmox-Host ist ein UGREEN DXP480T Plus. Wie er in mein Homelab passt, steht im Beitrag [Mini-PC als Heimserver](https://serverimkeller.de/mini-pc-heimserver).*
+
 ## License
 
 MIT – see [LICENSE](LICENSE).
