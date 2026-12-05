@@ -61,7 +61,7 @@ The `0x3a` LED protocol is based on the work in [miskcoo/ugreen_leds_controller]
 
 ## Background / Hintergrund
 
-My second Proxmox host is a UGREEN DXP480T Plus; how it fits into my homelab is described (in German) at https://serverimkeller.de/mini-pc-heimserver.
+My second Proxmox host is a UGREEN DXP480T Plus; how it fits into my homelab is described (in German) in [Mini-PC als Heimserver](https://serverimkeller.de/mini-pc-heimserver).
 
 *Mein zweiter Proxmox-Host ist ein UGREEN DXP480T Plus. Wie er in mein Homelab passt, steht im Beitrag [Mini-PC als Heimserver](https://serverimkeller.de/mini-pc-heimserver).*
 
